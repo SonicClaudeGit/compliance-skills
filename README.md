@@ -1,6 +1,6 @@
 # Compliance Skills for Claude Code
 
-Five free [Claude Code Skills](https://docs.claude.com/en/docs/claude-code/skills) distilled from real, shipped work across GRC/compliance products in pharma, biotech, and GDPR-regulated SaaS (audit-readiness scoring, ISO 27001 self-assessments, GRC platform builds, and production security hardening).
+Six free [Claude Code Skills](https://docs.claude.com/en/docs/claude-code/skills) distilled from real, shipped work across GRC/compliance products in pharma, biotech, and GDPR-regulated SaaS (audit-readiness scoring, ISO 27001 self-assessments, GRC platform builds, and production security hardening).
 
 Each skill is a standalone, reusable technique — not a product pitch. Drop any one of them into `.claude/skills/` in your own project and Claude Code will pick it up automatically when the matching situation comes up.
 
@@ -13,6 +13,7 @@ Each skill is a standalone, reusable technique — not a product pitch. Drop any
 | [`audit-trail-hardening`](skills/audit-trail-hardening/SKILL.md) | You're building an audit log on Postgres/Supabase that needs to be genuinely tamper-evident, with RLS tested against a real database. |
 | [`regulatory-gap-analysis-methodology`](skills/regulatory-gap-analysis-methodology/SKILL.md) | You're building a tool that scores documents against a regulatory framework and need the output to be reproducible and defensible, not just an LLM's impression. |
 | [`site-security-interrogation`](skills/site-security-interrogation/SKILL.md) | You want a quick, external, no-login security sanity check of a live domain before launch or periodically in production. |
+| [`website-launch-compliance-baseline`](skills/website-launch-compliance-baseline/SKILL.md) | You're standing up a new website/web app and need the legal basics in place — privacy policy, cookie consent, terms, lawful-basis mapping, email deliverability separation. |
 
 ## How to install one
 
@@ -25,7 +26,7 @@ cp -r skills/iso27001-soa-builder .claude/skills/
 
 Claude Code discovers it automatically — no restart or config needed. The skill's `description` field is what Claude matches against your request, so it activates when you ask something like "build us an SoA for this procurement questionnaire," not only on an exact skill name.
 
-## Why these five
+## Why these six
 
 Building compliance tooling for regulated industries (pharma/biotech GxP audit-readiness, a GRC assurance platform, supplier security questionnaires) surfaces the same handful of hard-won lessons over and over: the gap between "self-assessed" and "certified" is where companies get into real trouble, audit logs that aren't enforced at the database layer aren't really audit logs, and "let the AI just judge it" compliance tools don't survive scrutiny. These skills are that experience, generalized and stripped of anything proprietary to any one product.
 
