@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="KhanDo — Compliance Skills for Claude Code" width="100%">
+</p>
+
 # Compliance Skills for Claude Code
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/SonicClaudeGit/compliance-skills?style=social)](https://github.com/SonicClaudeGit/compliance-skills/stargazers)
