@@ -1,6 +1,11 @@
 # Compliance Skills for Claude Code
 
+[![GitHub Repo stars](https://img.shields.io/github/stars/SonicClaudeGit/compliance-skills?style=social)](https://github.com/SonicClaudeGit/compliance-skills/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Six free [Claude Code Skills](https://docs.claude.com/en/docs/claude-code/skills) distilled from real, shipped work across GRC/compliance products in pharma, biotech, and GDPR-regulated SaaS (audit-readiness scoring, ISO 27001 self-assessments, GRC platform builds, and production security hardening).
+
+If one of these saves you time, a ⭐ on the repo (top-right of this page) helps other people find it — that's the only "payment" this asks for.
 
 Each skill is a standalone, reusable technique — not a product pitch. Drop any one of them into `.claude/skills/` in your own project and Claude Code will pick it up automatically when the matching situation comes up.
 
